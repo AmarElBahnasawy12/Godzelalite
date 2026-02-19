@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    background-image: url(../img/pngtree-contemporary-authentic-3d-renderings-of-web-login-page-templates-picture-image_8832124.jpg);
+    background-repeat: no-repeat;             
+    background-size: cover;                   
+    background-position: center;               
+    
+
+
+ }
+.log{
+    position:absolute;
+    top:25%;
+    left: 40%;
+     width: 29%;
+     padding: 10px;
+     border: 7px #0a0d0b solid;
+    background: 
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), /* هذا التدرج لإضافة الشفافية */
+        url("../img/li.jfif") no-repeat center center fixed;
+     color:#fff;
+     border-radius: 18px;
+  background-repeat: no-repeat;             
+    background-size: cover;                   
+    background-position: center;      
+     
+}
+a{
+    margin: 8px;
+}
